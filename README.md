@@ -4,7 +4,7 @@
 
 **Every open software, data & AI internship, co-op, new grad and junior developer job in Canada — one list, checked every hour, closed roles removed automatically.**
 
-![open roles](https://img.shields.io/badge/open%20roles-854-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-392-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-110-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
+![open roles](https://img.shields.io/badge/open%20roles-853-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-393-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-110-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
 
 [**Browse & filter on csjobs.ca**](https://csjobs.ca/jobs?utm_source=github&utm_medium=readme) · [**Get alerts for new roles**](https://csjobs.ca/auth?mode=signup&utm_source=github&utm_medium=readme) · [**Add a job**](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad/issues/new?template=add-job.yml)
 
@@ -27,13 +27,13 @@ Covers backend, frontend and full-stack development, software engineering, data 
 - Sorted newest first; roles at the same company are grouped with ↳.
 - 🔥 = posted in the last 48 hours · ✨ = big-name company (FAANG, unicorns, Fortune 500) — full details with [csjobs.ca Pro](https://csjobs.ca/upgrade?utm_source=github&utm_medium=readme)
 
-**Jump to:** [🎓 Internships & Co-ops (625)](#-internships--co-ops) · [🚀 New Grad & Junior (229)](#-new-grad--junior-roles)
+**Jump to:** [🎓 Internships & Co-ops (625)](#-internships--co-ops) · [🚀 New Grad & Junior (228)](#-new-grad--junior-roles)
 
 **By city:** [Toronto](https://csjobs.ca/internships/toronto?utm_source=github&utm_medium=readme) · [Waterloo](https://csjobs.ca/internships/waterloo?utm_source=github&utm_medium=readme) · [Ottawa](https://csjobs.ca/internships/ottawa?utm_source=github&utm_medium=readme) · [Montreal](https://csjobs.ca/internships/montreal?utm_source=github&utm_medium=readme) · [Vancouver](https://csjobs.ca/internships/vancouver?utm_source=github&utm_medium=readme) · [Calgary](https://csjobs.ca/internships/calgary?utm_source=github&utm_medium=readme) · [Remote](https://csjobs.ca/internships/remote?utm_source=github&utm_medium=readme) · [International students](https://csjobs.ca/internships/international-students?utm_source=github&utm_medium=readme)
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated December 9, 2026 at 15:25 UTC_
+_Last updated December 9, 2026 at 17:04 UTC_
 
 ---
 
@@ -41,6 +41,7 @@ _Last updated December 9, 2026 at 15:25 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | :---: | :---: |
+| **[Digital Commerce](https://csjobs.ca/companies/digital-commerce?utm_source=github&utm_medium=readme)** | 🔥 Data Analyst Co-op Student / Settlement | Calgary, AB | [Apply](https://csjobs.ca/jobs/1866161/data-analyst-co-op-student-settlement-at-digital-commerce-group?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[Magna International](https://csjobs.ca/companies/magna-international?utm_source=github&utm_medium=readme)** | 🔥 Co-op, Test Technician | Newmarket, ON | [Apply](https://csjobs.ca/jobs/1865815/co-op-test-technician-at-magna-international?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[TD Bank](https://csjobs.ca/companies/td-bank?utm_source=github&utm_medium=readme)** | 🔥 Data Analyst Intern/Co-op | Toronto, ON | [Apply](https://csjobs.ca/jobs/1865276/data-analyst-intern-co-op-at-td-bank?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[EBC](https://csjobs.ca/companies/ebc?utm_source=github&utm_medium=readme)** | 🔥 Site Security Coordinator - Intern | North York, ON | [Apply](https://csjobs.ca/jobs/1864824/site-security-coordinator-intern-at-ebc-inc?utm_source=github&utm_medium=readme) | Dec 9 |
@@ -92,7 +93,6 @@ _Last updated December 9, 2026 at 15:25 UTC_
 | ↳ | 🔥 Intern, Project Coordination and Tool Development, Engineering Strategy (Winter 2027) | Dorval, QC | [Apply](https://csjobs.ca/jobs/1856036/intern-project-coordination-and-tool-development-engineering-strategy-winter-202?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Microsoft](https://csjobs.ca/companies/microsoft?utm_source=github&utm_medium=readme)** | 🔥 Stagiaire en opérations critiques Centre de données / Critical Environment Ops INTERN Data Center | Québec City, QC | [✨ Pro](https://csjobs.ca/jobs/1855802/stagiaire-en-operations-critiques-centre-de-donnees-critical-environment-ops-int?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[GAOGROUP](https://csjobs.ca/companies/gaogroup?utm_source=github&utm_medium=readme)** | 🔥 AI & IoT (AIoT) Engineering Intern | Pickering, ON | [Apply](https://csjobs.ca/jobs/1855208/ai-iot-aiot-engineering-intern-at-gaogroup-inc?utm_source=github&utm_medium=readme) | Dec 8 |
-| **[Loblaw Companies](https://csjobs.ca/companies/loblaw-companies?utm_source=github&utm_medium=readme)** | 🔥 Engineering Analyst - PEY Co-op Student | 1 Presidents Choice Circle, Brampton | [Apply](https://csjobs.ca/jobs/1854859/engineering-analyst-pey-co-op-student-at-loblaw-companies?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[CAE](https://csjobs.ca/companies/cae?utm_source=github&utm_medium=readme)** | 🔥 C-GSS-156  Supplier Data Agent Intern | Montreal (St. Laurent) | [Apply](https://csjobs.ca/jobs/1854362/c-gss-156-supplier-data-agent-intern-at-cae?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Lincoln Electric](https://csjobs.ca/companies/lincoln-electric?utm_source=github&utm_medium=readme)** | 🔥 Engineering Spring 2027 Internship (Mississauga, Canada) | Mississauga, ON | [Apply](https://csjobs.ca/jobs/1854122/engineering-spring-2027-internship-mississauga-canada-at-lincoln-electric?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Canada Rocket](https://csjobs.ca/companies/canada-rocket?utm_source=github&utm_medium=readme)** | 🔥 Engineering Student Internship, Avionics (Spring 2027) | Etobicoke, ON / Toronto, ON | [Apply](https://csjobs.ca/jobs/1853756/engineering-student-internship-avionics-spring-2027-at-canada-rocket-company?utm_source=github&utm_medium=readme) | Dec 8 |
@@ -740,7 +740,6 @@ _Last updated December 9, 2026 at 15:25 UTC_
 | **[TD](https://csjobs.ca/companies/td?utm_source=github&utm_medium=readme)** | Associate Software Engineer-15 | Toronto, ON | [Apply](https://csjobs.ca/jobs/1758639/associate-software-engineer-15-at-td?utm_source=github&utm_medium=readme) | Dec 1 |
 | **[STERIS](https://csjobs.ca/companies/steris?utm_source=github&utm_medium=readme)** | Systems Performance Engineering Associate I | Ottawa, ON | [Apply](https://csjobs.ca/jobs/1758008/systems-performance-engineering-associate-i-at-steris?utm_source=github&utm_medium=readme) | Dec 1 |
 | **[ATB Financial](https://csjobs.ca/companies/atb-financial?utm_source=github&utm_medium=readme)** | Junior Data Developer, Enterprise Risk Management | Edmonton, AB | [Apply](https://csjobs.ca/jobs/1756834/junior-data-developer-enterprise-risk-management-at-atb-financial?utm_source=github&utm_medium=readme) | Dec 1 |
-| **[TD Bank](https://csjobs.ca/companies/td-bank?utm_source=github&utm_medium=readme)** | Associate Software Engineer-15 | Toronto, ON | [Apply](https://csjobs.ca/jobs/1753090/associate-software-engineer-15-at-td-bank?utm_source=github&utm_medium=readme) | Dec 1 |
 | **[Jabil](https://csjobs.ca/companies/jabil?utm_source=github&utm_medium=readme)** | Junior Firmware Development Engineer | Ottawa / Kanata, ON | [Apply](https://csjobs.ca/jobs/1747698/junior-firmware-development-engineer-at-jabil?utm_source=github&utm_medium=readme) | Dec 1 |
 | **[Nokia](https://csjobs.ca/companies/nokia?utm_source=github&utm_medium=readme)** | Jr. Embedded Software Developer - Timing and Synchronization | Kanata, ON | [✨ Pro](https://csjobs.ca/jobs/1745807/jr-embedded-software-developer-timing-and-synchronization-at-nokia?utm_source=github&utm_medium=readme) | Dec 1 |
 | **[MDA Space](https://csjobs.ca/companies/mda-space?utm_source=github&utm_medium=readme)** | Junior Test Engineer - Digital | Sainte-Anne-de-Bellevue, QC | [Apply](https://csjobs.ca/jobs/1784445/junior-test-engineer-digital-at-mda-space?utm_source=github&utm_medium=readme) | Nov 30 |
