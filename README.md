@@ -4,7 +4,7 @@
 
 **Every open software, data & AI internship, co-op, new grad and junior developer job in Canada — one list, checked every hour, closed roles removed automatically.**
 
-![open roles](https://img.shields.io/badge/open%20roles-855-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-397-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-114-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
+![open roles](https://img.shields.io/badge/open%20roles-854-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-397-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-113-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
 
 [**Browse & filter on csjobs.ca**](https://csjobs.ca/jobs?utm_source=github&utm_medium=readme) · [**Get alerts for new roles**](https://csjobs.ca/auth?mode=signup&utm_source=github&utm_medium=readme) · [**Add a job**](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad/issues/new?template=add-job.yml)
 
@@ -27,13 +27,13 @@ Covers backend, frontend and full-stack development, software engineering, data 
 - Sorted newest first; roles at the same company are grouped with ↳.
 - 🔥 = posted in the last 48 hours · ✨ = big-name company (FAANG, unicorns, Fortune 500) — full details with [csjobs.ca Pro](https://csjobs.ca/upgrade?utm_source=github&utm_medium=readme)
 
-**Jump to:** [🎓 Internships & Co-ops (630)](#-internships--co-ops) · [🚀 New Grad & Junior (225)](#-new-grad--junior-roles)
+**Jump to:** [🎓 Internships & Co-ops (629)](#-internships--co-ops) · [🚀 New Grad & Junior (225)](#-new-grad--junior-roles)
 
 **By city:** [Toronto](https://csjobs.ca/internships/toronto?utm_source=github&utm_medium=readme) · [Waterloo](https://csjobs.ca/internships/waterloo?utm_source=github&utm_medium=readme) · [Ottawa](https://csjobs.ca/internships/ottawa?utm_source=github&utm_medium=readme) · [Montreal](https://csjobs.ca/internships/montreal?utm_source=github&utm_medium=readme) · [Vancouver](https://csjobs.ca/internships/vancouver?utm_source=github&utm_medium=readme) · [Calgary](https://csjobs.ca/internships/calgary?utm_source=github&utm_medium=readme) · [Remote](https://csjobs.ca/internships/remote?utm_source=github&utm_medium=readme) · [International students](https://csjobs.ca/internships/international-students?utm_source=github&utm_medium=readme)
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated December 10, 2026 at 15:26 UTC_
+_Last updated December 10, 2026 at 15:32 UTC_
 
 ---
 
@@ -72,7 +72,6 @@ _Last updated December 10, 2026 at 15:26 UTC_
 | **[Loblaw](https://csjobs.ca/companies/loblaw?utm_source=github&utm_medium=readme)** | 🔥 Design Engineer - Co-op Student | Toronto, ON | [Apply](https://csjobs.ca/jobs/1866987/design-engineer-co-op-student-at-loblaw?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[BlackBerry](https://csjobs.ca/companies/blackberry?utm_source=github&utm_medium=readme)** | 🔥 Marketing AI & Automation Student Developer - Winter Term | Waterloo, ON | [Apply](https://csjobs.ca/jobs/1866722/marketing-ai-automation-student-developer-winter-term-at-blackberry?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[Digital Commerce](https://csjobs.ca/companies/digital-commerce?utm_source=github&utm_medium=readme)** | 🔥 Data Analyst Co-op Student / Settlement | Calgary, AB | [Apply](https://csjobs.ca/jobs/1866161/data-analyst-co-op-student-settlement-at-digital-commerce-group?utm_source=github&utm_medium=readme) | Dec 9 |
-| **[TD Bank](https://csjobs.ca/companies/td-bank?utm_source=github&utm_medium=readme)** | 🔥 Data Analyst Intern/Co-op | Toronto, ON | [Apply](https://csjobs.ca/jobs/1865276/data-analyst-intern-co-op-at-td-bank?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[EBC](https://csjobs.ca/companies/ebc?utm_source=github&utm_medium=readme)** | 🔥 Site Security Coordinator - Intern | North York, ON | [Apply](https://csjobs.ca/jobs/1864824/site-security-coordinator-intern-at-ebc-inc?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[Celestica](https://csjobs.ca/companies/celestica?utm_source=github&utm_medium=readme)** | 🔥 Student Intern, Salesforce Developer 1 | Toronto, ON | [Apply](https://csjobs.ca/jobs/1864599/student-intern-salesforce-developer-1-at-celestica?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[Atlantic Packaging Products](https://csjobs.ca/companies/atlantic-packaging-products?utm_source=github&utm_medium=readme)** | 🔥 IT Coop-Student | Hamilton, ON | [Apply](https://csjobs.ca/jobs/1864520/it-coop-student-at-atlantic-packaging-products-ltd?utm_source=github&utm_medium=readme) | Dec 9 |
@@ -92,7 +91,6 @@ _Last updated December 10, 2026 at 15:26 UTC_
 | **[Scotiabank](https://csjobs.ca/companies/scotiabank?utm_source=github&utm_medium=readme)** | 🔥 Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027 | Toronto, ON | [Apply](https://csjobs.ca/jobs/1874063/global-banking-and-markets-global-analytic-financial-engineering-gafe-intern-co-?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Jacobs](https://csjobs.ca/companies/jacobs?utm_source=github&utm_medium=readme)** | 🔥 Engineering Co-op – Fall 2027 | Burnaby, BC | [Apply](https://csjobs.ca/jobs/1872602/engineering-co-op-fall-2027-at-jacobs?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Kepler Communications](https://csjobs.ca/companies/kepler-communications?utm_source=github&utm_medium=readme)** | 🔥 IT Intern (May 2027) (4 - 8 months) | Toronto, ON | [Apply](https://csjobs.ca/jobs/1868921/it-intern-may-2027-4-8-months-at-kepler-communications-inc?utm_source=github&utm_medium=readme) | Dec 8 |
-| **[Generac](https://csjobs.ca/companies/generac?utm_source=github&utm_medium=readme)** | 🔥 Software Engineer Co-op | Toronto, ON / Toronto | [Apply](https://csjobs.ca/jobs/1865139/software-engineer-co-op-at-generac?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[ecobee](https://csjobs.ca/companies/ecobee?utm_source=github&utm_medium=readme)** | 🔥 Software Engineer co-op | Toronto, ON | [Apply](https://csjobs.ca/jobs/1862777/software-engineer-co-op-at-ecobee-technologies-ulc?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Stantec](https://csjobs.ca/companies/stantec?utm_source=github&utm_medium=readme)** | 🔥 Substation Engineering Co-op – Energy (Winter 2027) – 4 Month Term | Burnaby, BC | [Apply](https://csjobs.ca/jobs/1862436/substation-engineering-co-op-energy-winter-2027-4-month-term-at-stantec?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Kepler Communications](https://csjobs.ca/companies/kepler-communications?utm_source=github&utm_medium=readme)** | 🔥 IT Intern (May 2027) (4 - 8 months) | Toronto, ON | [Apply](https://csjobs.ca/jobs/1861829/it-intern-may-2027-4-8-months-at-kepler-communications?utm_source=github&utm_medium=readme) | Dec 8 |
@@ -112,6 +110,7 @@ _Last updated December 10, 2026 at 15:26 UTC_
 | **[KPMG](https://csjobs.ca/companies/kpmg?utm_source=github&utm_medium=readme)** | 🔥 QC - Gestion des risques - Stagiaire Cybersécurité / 2027 | Montreal, QC | [Apply](https://csjobs.ca/jobs/1857518/qc-gestion-des-risques-stagiaire-cybersecurite-2027-at-kpmg-canada?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Kepler Communications](https://csjobs.ca/companies/kepler-communications?utm_source=github&utm_medium=readme)** | 🔥 Systems Engineering Intern (May 2027) (8-16 months) | Toronto, ON | [Apply](https://csjobs.ca/jobs/1857514/systems-engineering-intern-may-2027-8-16-months-at-kepler-communications-inc?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[TMX](https://csjobs.ca/companies/tmx?utm_source=github&utm_medium=readme)** | 🔥 DevOps Analyst Intern | Montréal, QC | [Apply](https://csjobs.ca/jobs/1857416/devops-analyst-intern-at-tmx-group-limited?utm_source=github&utm_medium=readme) | Dec 8 |
+| **[Generac](https://csjobs.ca/companies/generac?utm_source=github&utm_medium=readme)** | 🔥 Software Engineer co-op | Toronto | [Apply](https://csjobs.ca/jobs/1857380/software-engineer-co-op-at-generac?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Miru Smart](https://csjobs.ca/companies/miru-smart?utm_source=github&utm_medium=readme)** | 🔥 Software Developer Co-op | Vancouver, BC | [Apply](https://csjobs.ca/jobs/1857332/software-developer-co-op-at-miru-smart-technologies-corp?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Nokia](https://csjobs.ca/companies/nokia?utm_source=github&utm_medium=readme)** | 🔥 Technical Documentation Writer Summer Intern | Canada | [✨ Pro](https://csjobs.ca/jobs/1856956/technical-documentation-writer-summer-intern-at-nokia?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Bombardier](https://csjobs.ca/companies/bombardier?utm_source=github&utm_medium=readme)** | 🔥 Intern, Engineering - Service (Winter 2027) | Dorval, QC | [Apply](https://csjobs.ca/jobs/1856054/intern-engineering-service-winter-2027-at-bombardier?utm_source=github&utm_medium=readme) | Dec 8 |
