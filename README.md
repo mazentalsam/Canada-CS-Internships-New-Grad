@@ -33,7 +33,7 @@ Covers backend, frontend and full-stack development, software engineering, data 
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated December 10, 2026 at 12:28 UTC_
+_Last updated December 10, 2026 at 12:57 UTC_
 
 ---
 
@@ -692,13 +692,13 @@ _Last updated December 10, 2026 at 12:28 UTC_
 | **[Stantec](https://csjobs.ca/companies/stantec?utm_source=github&utm_medium=readme)** | 🔥 Land Development Engineering Graduate | Mississauga, ON | [Apply](https://csjobs.ca/jobs/1862823/land-development-engineering-graduate-at-stantec?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[Logic Tech](https://csjobs.ca/companies/logic-tech?utm_source=github&utm_medium=readme)** | 🔥 Junior Software Engineer | Markham, ON | [Apply](https://csjobs.ca/jobs/1861478/junior-software-engineer-at-logic-tech-corporation?utm_source=github&utm_medium=readme) | Dec 9 |
 | **[Affirm](https://csjobs.ca/companies/affirm?utm_source=github&utm_medium=readme)** | 🔥 Software Engineer I, Backend (Edge Traffic) | Halifax, NS / Queens, PE / London, ON +8 more | [Apply](https://csjobs.ca/jobs/1859101/software-engineer-i-backend-edge-traffic-at-affirm?utm_source=github&utm_medium=readme) | Dec 9 |
+| **[Amdocs](https://csjobs.ca/companies/amdocs?utm_source=github&utm_medium=readme)** | 🔥 Graduate - Software Engineer (Java/Linux) | Brampton, ON | [Apply](https://csjobs.ca/jobs/1875350/graduate-software-engineer-java-linux-at-amdocs?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[D.M. Wills Associates](https://csjobs.ca/companies/d-m-wills-associates?utm_source=github&utm_medium=readme)** | 🔥 Engineering Graduate, Land Development Engineering | Peterborough, ON | [Apply](https://csjobs.ca/jobs/1861476/engineering-graduate-land-development-engineering-at-d-m-wills-associates-limite?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Remarcable](https://csjobs.ca/companies/remarcable?utm_source=github&utm_medium=readme)** | 🔥 Associate Analytics Engineer 1 | Vancouver, BC | [Apply](https://csjobs.ca/jobs/1858680/associate-analytics-engineer-1-at-remarcable?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[CIBC](https://csjobs.ca/companies/cibc?utm_source=github&utm_medium=readme)** | 🔥 Associate, Data Science - Global Transaction Banking | Toronto, ON | [Apply](https://csjobs.ca/jobs/1858055/associate-data-science-global-transaction-banking-at-cibc?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Intact](https://csjobs.ca/companies/intact?utm_source=github&utm_medium=readme)** | 🔥 Rating Systems Programmer-Analyst I | Montreal, QC / Montréal, QC | [Apply](https://csjobs.ca/jobs/1858042/rating-systems-programmer-analyst-i-at-intact?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[DropLab](https://csjobs.ca/companies/droplab?utm_source=github&utm_medium=readme)** | 🔥 Junior Firmware & Test Engineer | Toronto, ON | [Apply](https://csjobs.ca/jobs/1857947/junior-firmware-test-engineer-at-droplab-inc?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[telMAX](https://csjobs.ca/companies/telmax?utm_source=github&utm_medium=readme)** | 🔥 Cyber & IT Security Associate | Markham, ON | [Apply](https://csjobs.ca/jobs/1856040/cyber-it-security-associate-at-telmax-inc?utm_source=github&utm_medium=readme) | Dec 8 |
-| **[Amdocs](https://csjobs.ca/companies/amdocs?utm_source=github&utm_medium=readme)** | 🔥 Graduate - Software Engineer (Java/Linux) | Brampton, ON | [Apply](https://csjobs.ca/jobs/1855106/graduate-software-engineer-java-linux-at-amdocs?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Wonderbrands](https://csjobs.ca/companies/wonderbrands?utm_source=github&utm_medium=readme)** | 🔥 IT Technical Support Analyst (Open to New Graduates) | Etobicoke, ON | [Apply](https://csjobs.ca/jobs/1854106/it-technical-support-analyst-open-to-new-graduates-at-wonderbrands?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[Ledcor](https://csjobs.ca/companies/ledcor?utm_source=github&utm_medium=readme)** | 🔥 Junior ServiceNow Developer | Vancouver, BC | [Apply](https://csjobs.ca/jobs/1852792/junior-servicenow-developer-at-ledcor?utm_source=github&utm_medium=readme) | Dec 8 |
 | **[RBBS Telecom](https://csjobs.ca/companies/rbbs-telecom?utm_source=github&utm_medium=readme)** | 🔥 IT Network Technician, Junior | Cranbrook, BC | [Apply](https://csjobs.ca/jobs/1850829/it-network-technician-junior-at-rbbs-telecom?utm_source=github&utm_medium=readme) | Dec 8 |
