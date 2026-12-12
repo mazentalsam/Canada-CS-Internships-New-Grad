@@ -4,7 +4,7 @@
 
 **Every open software, data & AI internship, co-op, new grad and junior developer job in Canada — one list, checked every hour, closed roles removed automatically.**
 
-![open roles](https://img.shields.io/badge/open%20roles-803-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-367-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-109-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
+![open roles](https://img.shields.io/badge/open%20roles-803-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-367-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-110-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
 
 [**Browse & filter on csjobs.ca**](https://csjobs.ca/jobs?utm_source=github&utm_medium=readme) · [**Get alerts for new roles**](https://csjobs.ca/auth?mode=signup&utm_source=github&utm_medium=readme) · [**Add a job**](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad/issues/new?template=add-job.yml)
 
@@ -27,13 +27,13 @@ Covers backend, frontend and full-stack development, software engineering, data 
 - Sorted newest first; roles at the same company are grouped with ↳.
 - 🔥 = posted in the last 48 hours · ✨ = big-name company (FAANG, unicorns, Fortune 500) — full details with [csjobs.ca Pro](https://csjobs.ca/upgrade?utm_source=github&utm_medium=readme)
 
-**Jump to:** [🎓 Internships & Co-ops (594)](#-internships--co-ops) · [🚀 New Grad & Junior (209)](#-new-grad--junior-roles)
+**Jump to:** [🎓 Internships & Co-ops (593)](#-internships--co-ops) · [🚀 New Grad & Junior (210)](#-new-grad--junior-roles)
 
 **By city:** [Toronto](https://csjobs.ca/internships/toronto?utm_source=github&utm_medium=readme) · [Waterloo](https://csjobs.ca/internships/waterloo?utm_source=github&utm_medium=readme) · [Ottawa](https://csjobs.ca/internships/ottawa?utm_source=github&utm_medium=readme) · [Montreal](https://csjobs.ca/internships/montreal?utm_source=github&utm_medium=readme) · [Vancouver](https://csjobs.ca/internships/vancouver?utm_source=github&utm_medium=readme) · [Calgary](https://csjobs.ca/internships/calgary?utm_source=github&utm_medium=readme) · [Remote](https://csjobs.ca/internships/remote?utm_source=github&utm_medium=readme) · [International students](https://csjobs.ca/internships/international-students?utm_source=github&utm_medium=readme)
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated December 12, 2026 at 21:24 UTC_
+_Last updated December 12, 2026 at 21:58 UTC_
 
 ---
 
@@ -281,7 +281,6 @@ _Last updated December 12, 2026 at 21:24 UTC_
 | **[Rivian and Volkswagen](https://csjobs.ca/companies/rivian-and-volkswagen?utm_source=github&utm_medium=readme)** | Data Engineering Intern, AI & Analytics | Toronto | [Apply](https://csjobs.ca/jobs/1790461/data-engineering-intern-ai-analytics-at-rivian-and-volkswagen-group-technologies?utm_source=github&utm_medium=readme) | Dec 2 |
 | **[NVIDIA](https://csjobs.ca/companies/nvidia?utm_source=github&utm_medium=readme)** | Software Engineer Intern - AI Inference Systems | Canada | [✨ Pro](https://csjobs.ca/jobs/1785160/software-engineer-intern-ai-inference-systems-at-nvidia?utm_source=github&utm_medium=readme) | Dec 2 |
 | **[FlatironDragados](https://csjobs.ca/companies/flatirondragados?utm_source=github&utm_medium=readme)** | IT Co-op | Whitby, ON | [Apply](https://csjobs.ca/jobs/1784517/it-co-op-at-flatirondragados?utm_source=github&utm_medium=readme) | Dec 2 |
-| **[Alstom](https://csjobs.ca/companies/alstom?utm_source=github&utm_medium=readme)** | Data Analyst Intern (WINTER 2027) | Toronto, ON | [Apply](https://csjobs.ca/jobs/1784342/data-analyst-intern-winter-2027-at-alstom?utm_source=github&utm_medium=readme) | Dec 2 |
 | **[Contrôles Laurentide](https://csjobs.ca/companies/controles-laurentide?utm_source=github&utm_medium=readme)** | Sales Engineer - Intern | Kirkland, QC | [Apply](https://csjobs.ca/jobs/1783388/sales-engineer-intern-at-controles-laurentide-laurentide-controls?utm_source=github&utm_medium=readme) | Dec 2 |
 | **[Ontario Energy Board](https://csjobs.ca/companies/ontario-energy-board?utm_source=github&utm_medium=readme)** | Co-op Student, Information Technology | Toronto, ON | [Apply](https://csjobs.ca/jobs/1783218/co-op-student-information-technology-at-ontario-energy-board?utm_source=github&utm_medium=readme) | Dec 2 |
 | **[SOTI](https://csjobs.ca/companies/soti?utm_source=github&utm_medium=readme)** | Software Developer Intern - Full-Stack Development (May 2027 - 12 months) | Mississauga, Canada – Meadowvale Office (HQ) | [Apply](https://csjobs.ca/jobs/1782144/software-developer-intern-full-stack-development-may-2027-12-months-at-soti?utm_source=github&utm_medium=readme) | Dec 2 |
@@ -646,6 +645,7 @@ _Last updated December 12, 2026 at 21:24 UTC_
 | **[MDA Space](https://csjobs.ca/companies/mda-space?utm_source=github&utm_medium=readme)** | 🔥 Junior Quality Assurance Engineer - Electronics | Sainte-Anne-de-Bellevue, QC | [Apply](https://csjobs.ca/jobs/1891036/junior-quality-assurance-engineer-electronics-at-mda-space?utm_source=github&utm_medium=readme) | Dec 12 |
 | **[TechDoQuest](https://csjobs.ca/companies/techdoquest?utm_source=github&utm_medium=readme)** | 🔥 Salesforce Data Engineer 1 Foundation Load | Scarborough, ON | [Apply](https://csjobs.ca/jobs/1890940/salesforce-data-engineer-1-foundation-load-at-techdoquest?utm_source=github&utm_medium=readme) | Dec 12 |
 | **[AtkinsRéalis](https://csjobs.ca/companies/atkinsrealis?utm_source=github&utm_medium=readme)** | 🔥 Junior Reactor Design Engineer | CA.ON.Pickering.1340 Pickering Parkway | [Apply](https://csjobs.ca/jobs/1890713/junior-reactor-design-engineer-at-atkinsrealis?utm_source=github&utm_medium=readme) | Dec 12 |
+| **[TD](https://csjobs.ca/companies/td?utm_source=github&utm_medium=readme)** | 🔥 Global Transaction Banking (GTB), Engineer I | Toronto, ON | [Apply](https://csjobs.ca/jobs/1899875/global-transaction-banking-gtb-engineer-i-at-td?utm_source=github&utm_medium=readme) | Dec 11 |
 | **[Joblinxsapp](https://csjobs.ca/companies/joblinxsapp?utm_source=github&utm_medium=readme)** | 🔥 Systems Analyst (Junior) | Toronto, ON | [Apply](https://csjobs.ca/jobs/1893452/systems-analyst-junior-at-joblinxsapp?utm_source=github&utm_medium=readme) | Dec 11 |
 | **[Hariat](https://csjobs.ca/companies/hariat?utm_source=github&utm_medium=readme)** | 🔥 Associate UX/UI Developer (Enterprise AI Platform) | St John’s, NL | [Apply](https://csjobs.ca/jobs/1888108/associate-ux-ui-developer-enterprise-ai-platform-at-hariat?utm_source=github&utm_medium=readme) | Dec 11 |
 | **[Intuit](https://csjobs.ca/companies/intuit?utm_source=github&utm_medium=readme)** | 🔥 Software Developer 1, TurboTax Canada | Toronto, ON | [Apply](https://csjobs.ca/jobs/1888106/software-developer-1-turbotax-canada-at-intuit?utm_source=github&utm_medium=readme) | Dec 11 |
