@@ -4,7 +4,7 @@
 
 **Every open software, data & AI internship, co-op, new grad and junior developer job in Canada — one list, checked every hour, closed roles removed automatically.**
 
-![open roles](https://img.shields.io/badge/open%20roles-776-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-356-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-30-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
+![open roles](https://img.shields.io/badge/open%20roles-777-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-357-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-31-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
 
 [**Browse & filter on csjobs.ca**](https://csjobs.ca/jobs?utm_source=github&utm_medium=readme) · [**Get alerts for new roles**](https://csjobs.ca/auth?mode=signup&utm_source=github&utm_medium=readme) · [**Add a job**](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad/issues/new?template=add-job.yml)
 
@@ -27,13 +27,13 @@ Covers backend, frontend and full-stack development, software engineering, data 
 - Sorted newest first; roles at the same company are grouped with ↳.
 - 🔥 = posted in the last 48 hours · ✨ = big-name company (FAANG, unicorns, Fortune 500) — full details with [csjobs.ca Pro](https://csjobs.ca/upgrade?utm_source=github&utm_medium=readme)
 
-**Jump to:** [🎓 Internships & Co-ops (572)](#-internships--co-ops) · [🚀 New Grad & Junior (204)](#-new-grad--junior-roles)
+**Jump to:** [🎓 Internships & Co-ops (572)](#-internships--co-ops) · [🚀 New Grad & Junior (205)](#-new-grad--junior-roles)
 
 **By city:** [Toronto](https://csjobs.ca/internships/toronto?utm_source=github&utm_medium=readme) · [Waterloo](https://csjobs.ca/internships/waterloo?utm_source=github&utm_medium=readme) · [Ottawa](https://csjobs.ca/internships/ottawa?utm_source=github&utm_medium=readme) · [Montreal](https://csjobs.ca/internships/montreal?utm_source=github&utm_medium=readme) · [Vancouver](https://csjobs.ca/internships/vancouver?utm_source=github&utm_medium=readme) · [Calgary](https://csjobs.ca/internships/calgary?utm_source=github&utm_medium=readme) · [Remote](https://csjobs.ca/internships/remote?utm_source=github&utm_medium=readme) · [International students](https://csjobs.ca/internships/international-students?utm_source=github&utm_medium=readme)
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated December 14, 2026 at 03:25 UTC_
+_Last updated December 14, 2026 at 04:08 UTC_
 
 ---
 
@@ -618,6 +618,7 @@ _Last updated December 14, 2026 at 03:25 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | :---: | :---: |
+| **[Caliber Insights](https://csjobs.ca/companies/caliber-insights?utm_source=github&utm_medium=readme)** | 🔥 Environmental Scientist / Engineering Graduate | Guelph, ON | [Apply](https://csjobs.ca/jobs/1913112/environmental-scientist-engineering-graduate-at-caliber-insights-inc?utm_source=github&utm_medium=readme) | Dec 14 |
 | **[S M Software Solutions](https://csjobs.ca/companies/s-m-software-solutions?utm_source=github&utm_medium=readme)** | 🔥 RQ11851 – Systems Analyst – Junior | Toronto, ON | [Apply](https://csjobs.ca/jobs/1912014/rq11851-systems-analyst-junior-at-s-m-software-solutions-inc?utm_source=github&utm_medium=readme) | Dec 14 |
 | **[Hunter Bond](https://csjobs.ca/companies/hunter-bond?utm_source=github&utm_medium=readme)** | 🔥 Junior React Engineer - Montreal - Up to $145,000 CAD Starting Base + Exceptional Bonuses/Benefits | Montreal, QC | [Apply](https://csjobs.ca/jobs/1911807/junior-react-engineer-montreal-up-to-145-000-cad-starting-base-exceptional-bonus?utm_source=github&utm_medium=readme) | Dec 14 |
 | **[Deloitte](https://csjobs.ca/companies/deloitte?utm_source=github&utm_medium=readme)** | 🔥 Applied Managed Services & Cloud Managed Services - New Grad 2027 - Multiple Locations | Ottawa, ON / Montréal, QC / Vancouver, BC +2 more | [Apply](https://csjobs.ca/jobs/1910609/applied-managed-services-cloud-managed-services-new-grad-2027-multiple-locations?utm_source=github&utm_medium=readme) | Dec 13 |
