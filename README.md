@@ -4,7 +4,7 @@
 
 **Every open software, data & AI internship, co-op, new grad and junior developer job in Canada — one list, checked every hour, closed roles removed automatically.**
 
-![open roles](https://img.shields.io/badge/open%20roles-792-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-326-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-42-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
+![open roles](https://img.shields.io/badge/open%20roles-790-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-325-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-42-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
 
 [**Browse & filter on csjobs.ca**](https://csjobs.ca/jobs?utm_source=github&utm_medium=readme) · [**Get alerts for new roles**](https://csjobs.ca/auth?mode=signup&utm_source=github&utm_medium=readme) · [**Add a job**](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad/issues/new?template=add-job.yml)
 
@@ -27,13 +27,13 @@ Covers backend, frontend and full-stack development, software engineering, data 
 - Sorted newest first; roles at the same company are grouped with ↳.
 - 🔥 = posted in the last 48 hours · ✨ = big-name company (FAANG, unicorns, Fortune 500) — full details with [csjobs.ca Pro](https://csjobs.ca/upgrade?utm_source=github&utm_medium=readme)
 
-**Jump to:** [🎓 Internships & Co-ops (574)](#-internships--co-ops) · [🚀 New Grad & Junior (218)](#-new-grad--junior-roles)
+**Jump to:** [🎓 Internships & Co-ops (574)](#-internships--co-ops) · [🚀 New Grad & Junior (216)](#-new-grad--junior-roles)
 
 **By city:** [Toronto](https://csjobs.ca/internships/toronto?utm_source=github&utm_medium=readme) · [Waterloo](https://csjobs.ca/internships/waterloo?utm_source=github&utm_medium=readme) · [Ottawa](https://csjobs.ca/internships/ottawa?utm_source=github&utm_medium=readme) · [Montreal](https://csjobs.ca/internships/montreal?utm_source=github&utm_medium=readme) · [Vancouver](https://csjobs.ca/internships/vancouver?utm_source=github&utm_medium=readme) · [Calgary](https://csjobs.ca/internships/calgary?utm_source=github&utm_medium=readme) · [Remote](https://csjobs.ca/internships/remote?utm_source=github&utm_medium=readme) · [International students](https://csjobs.ca/internships/international-students?utm_source=github&utm_medium=readme)
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated December 21, 2026 at 02:59 UTC_
+_Last updated December 21, 2026 at 04:05 UTC_
 
 ---
 
@@ -703,8 +703,6 @@ _Last updated December 21, 2026 at 02:59 UTC_
 | **[TechDoQuest](https://csjobs.ca/companies/techdoquest?utm_source=github&utm_medium=readme)** | Salesforce Data Engineer 1 Foundation Load | Scarborough, ON | [Apply](https://csjobs.ca/jobs/1890940/salesforce-data-engineer-1-foundation-load-at-techdoquest?utm_source=github&utm_medium=readme) | Dec 12 |
 | **[AtkinsRéalis](https://csjobs.ca/companies/atkinsrealis?utm_source=github&utm_medium=readme)** | Junior Reactor Design Engineer | CA.ON.Pickering.1340 Pickering Parkway | [Apply](https://csjobs.ca/jobs/1890713/junior-reactor-design-engineer-at-atkinsrealis?utm_source=github&utm_medium=readme) | Dec 12 |
 | **[Intuit](https://csjobs.ca/companies/intuit?utm_source=github&utm_medium=readme)** | Software Developer 1, TurboTax Canada | Toronto, ON | [Apply](https://csjobs.ca/jobs/1917158/software-developer-1-turbotax-canada-at-intuit?utm_source=github&utm_medium=readme) | Dec 11 |
-| **[Bentley Systems](https://csjobs.ca/companies/bentley-systems?utm_source=github&utm_medium=readme)** | Application Security, Associate | Quebec City, QC | [Apply](https://csjobs.ca/jobs/1910061/application-security-associate-at-bentley-systems?utm_source=github&utm_medium=readme) | Dec 11 |
-| **[iQmetrix](https://csjobs.ca/companies/iqmetrix?utm_source=github&utm_medium=readme)** | Junior IT Support Analyst | Vancouver, BC | [Apply](https://csjobs.ca/jobs/1910060/junior-it-support-analyst-at-iqmetrix?utm_source=github&utm_medium=readme) | Dec 11 |
 | **[BioVectra](https://csjobs.ca/companies/biovectra?utm_source=github&utm_medium=readme)** | Associate Scientist, Technical Operations | Windsor, NS | [Apply](https://csjobs.ca/jobs/1910050/associate-scientist-technical-operations-at-biovectra-inc?utm_source=github&utm_medium=readme) | Dec 11 |
 | **[TD Bank](https://csjobs.ca/companies/td-bank?utm_source=github&utm_medium=readme)** | Global Transaction Banking (GTB), Engineer I | Toronto, ON | [Apply](https://csjobs.ca/jobs/1904402/global-transaction-banking-gtb-engineer-i-at-td-bank?utm_source=github&utm_medium=readme) | Dec 11 |
 | **[TD](https://csjobs.ca/companies/td?utm_source=github&utm_medium=readme)** | Global Transaction Banking (GTB), Engineer I | Toronto, ON | [Apply](https://csjobs.ca/jobs/1899875/global-transaction-banking-gtb-engineer-i-at-td?utm_source=github&utm_medium=readme) | Dec 11 |
@@ -751,7 +749,7 @@ _Last updated December 21, 2026 at 02:59 UTC_
 | **[Samsters](https://csjobs.ca/companies/samsters?utm_source=github&utm_medium=readme)** | Junior Backend Engineer - Features Team | Edmonton, AB | [Apply](https://csjobs.ca/jobs/1597629/junior-backend-engineer-features-team-at-samsters?utm_source=github&utm_medium=readme) | Nov 23 |
 | **[Fiserv](https://csjobs.ca/companies/fiserv?utm_source=github&utm_medium=readme)** | Production Support Associate-Tech Dept | Mississauga - Export | [Apply](https://csjobs.ca/jobs/1587532/production-support-associate-tech-dept-at-fiserv?utm_source=github&utm_medium=readme) | Nov 23 |
 | **[Gradient MSP](https://csjobs.ca/companies/gradient-msp?utm_source=github&utm_medium=readme)** | Junior Full Stack Developer | Remote in Canada | [Apply](https://csjobs.ca/jobs/1549846/junior-full-stack-developer-at-gradient-msp?utm_source=github&utm_medium=readme) | Nov 22 |
-| **[Hewlett Packard Enterprise](https://csjobs.ca/companies/hewlett-packard-enterprise?utm_source=github&utm_medium=readme)** | HPC Technology Consultant Graduate | Melbourne, Victoria | [Apply](https://csjobs.ca/jobs/1991452/hpc-technology-consultant-graduate-at-hewlett-packard-enterprise?utm_source=github&utm_medium=readme) | Nov 21 |
+| **[Hewlett Packard Enterprise](https://csjobs.ca/companies/hewlett-packard-enterprise?utm_source=github&utm_medium=readme)** | HPC Technology Consultant Graduate | Melbourne, Victoria | [Apply](https://csjobs.ca/jobs/1993012/hpc-technology-consultant-graduate-at-hewlett-packard-enterprise?utm_source=github&utm_medium=readme) | Nov 21 |
 | **[Hatch](https://csjobs.ca/companies/hatch?utm_source=github&utm_medium=readme)** | Junior / Intermediate Noise and Vibration Practitioner/Engineer | Mississauga, ON | [Apply](https://csjobs.ca/jobs/1601903/junior-intermediate-noise-and-vibration-practitioner-engineer-at-hatch?utm_source=github&utm_medium=readme) | Nov 21 |
 | **[Omnimed](https://csjobs.ca/companies/omnimed?utm_source=github&utm_medium=readme)** | ML Developer - Junior or Intermediate | Cookshire-Eaton, QC | [Apply](https://csjobs.ca/jobs/1549871/ml-developer-junior-or-intermediate-at-omnimed?utm_source=github&utm_medium=readme) | Nov 21 |
 | **[Amgen](https://csjobs.ca/companies/amgen?utm_source=github&utm_medium=readme)** | Sr Associate Software Engineer - Applied AI | Canada - Burnaby | [Apply](https://csjobs.ca/jobs/1984447/sr-associate-software-engineer-applied-ai-at-amgen?utm_source=github&utm_medium=readme) | Nov 20 |
@@ -813,7 +811,7 @@ _Last updated December 21, 2026 at 02:59 UTC_
 | **[Harbor](https://csjobs.ca/companies/harbor?utm_source=github&utm_medium=readme)** | Junior Developer (Finance Systems) | Remote | [Apply](https://csjobs.ca/jobs/1983099/junior-developer-finance-systems-at-harbor?utm_source=github&utm_medium=readme) | Sep 28 |
 | **[Quora](https://csjobs.ca/companies/quora?utm_source=github&utm_medium=readme)** | Software Engineer New Grad - Machine Learning Platform | Remote in Canada | [Apply](https://csjobs.ca/jobs/291164/software-engineer-new-grad-machine-learning-platform-at-quora?utm_source=github&utm_medium=readme) | Sep 26 |
 | **[Qualcomm](https://csjobs.ca/companies/qualcomm?utm_source=github&utm_medium=readme)** | Machine Learning Engineer, Frameworks & Performance (New Grad to Principal level) | Markham, ON | [✨ Pro](https://csjobs.ca/jobs/1983869/machine-learning-engineer-frameworks-performance-new-grad-to-principal-level-at-?utm_source=github&utm_medium=readme) | Sep 25 |
-| **[Axon](https://csjobs.ca/companies/axon?utm_source=github&utm_medium=readme)** | Graduate Site Reliability Engineer (Australia) | Melbourne, Victoria | [Apply](https://csjobs.ca/jobs/1991007/graduate-site-reliability-engineer-australia-at-axon?utm_source=github&utm_medium=readme) | Sep 22 |
+| **[Axon](https://csjobs.ca/companies/axon?utm_source=github&utm_medium=readme)** | Graduate Site Reliability Engineer (Australia) | Melbourne, Victoria | [Apply](https://csjobs.ca/jobs/1992581/graduate-site-reliability-engineer-australia-at-axon?utm_source=github&utm_medium=readme) | Sep 22 |
 | **[Capital de Recherche Tower](https://csjobs.ca/companies/capital-de-recherche-tower?utm_source=github&utm_medium=readme)** | C++ Software Developer New Grad | Montreal, QC | [Apply](https://csjobs.ca/jobs/1984145/c-software-developer-new-grad-at-capital-de-recherche-tower?utm_source=github&utm_medium=readme) | Sep 21 |
 | **[Stantec](https://csjobs.ca/companies/stantec?utm_source=github&utm_medium=readme)** | Engineering Graduate | Ottawa, ON | [Apply](https://csjobs.ca/jobs/1983771/engineering-graduate-at-stantec?utm_source=github&utm_medium=readme) | Sep 18 |
 | **[Stripe](https://csjobs.ca/companies/stripe?utm_source=github&utm_medium=readme)** | Software Engineer, Early Career — Immediate Start | Toronto | [✨ Pro](https://csjobs.ca/jobs/1031352/software-engineer-early-career-immediate-start-at-stripe?utm_source=github&utm_medium=readme) | Sep 17 |
