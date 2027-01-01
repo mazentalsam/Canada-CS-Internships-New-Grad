@@ -4,7 +4,7 @@
 
 **Every open software, data & AI internship, co-op, new grad and junior developer job in Canada — one list, checked every hour, closed roles removed automatically.**
 
-![open roles](https://img.shields.io/badge/open%20roles-720-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-266-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-45-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
+![open roles](https://img.shields.io/badge/open%20roles-719-e63946?style=flat-square) ![companies](https://img.shields.io/badge/companies-265-3b82f6?style=flat-square) ![new in 48h](https://img.shields.io/badge/new%20in%2048h-46-10b981?style=flat-square) ![updated](https://img.shields.io/badge/updated-hourly-8b5cf6?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/mazentalsam/Canada-CS-Internships-New-Grad?style=flat-square&label=stars&color=f59e0b)
 
 [**Browse & filter on csjobs.ca**](https://csjobs.ca/jobs?utm_source=github&utm_medium=readme) · [**Get alerts for new roles**](https://csjobs.ca/auth?mode=signup&utm_source=github&utm_medium=readme) · [**Add a job**](https://github.com/mazentalsam/Canada-CS-Internships-New-Grad/issues/new?template=add-job.yml)
 
@@ -27,13 +27,13 @@ Covers backend, frontend and full-stack development, software engineering, data 
 - Sorted newest first; roles at the same company are grouped with ↳.
 - 🔥 = posted in the last 48 hours · ✨ = big-name company (FAANG, unicorns, Fortune 500) — full details with [csjobs.ca Pro](https://csjobs.ca/upgrade?utm_source=github&utm_medium=readme)
 
-**Jump to:** [🎓 Internships & Co-ops (536)](#-internships--co-ops) · [🚀 New Grad & Junior (184)](#-new-grad--junior-roles)
+**Jump to:** [🎓 Internships & Co-ops (535)](#-internships--co-ops) · [🚀 New Grad & Junior (184)](#-new-grad--junior-roles)
 
 **By city:** [Toronto](https://csjobs.ca/internships/toronto?utm_source=github&utm_medium=readme) · [Waterloo](https://csjobs.ca/internships/waterloo?utm_source=github&utm_medium=readme) · [Ottawa](https://csjobs.ca/internships/ottawa?utm_source=github&utm_medium=readme) · [Montreal](https://csjobs.ca/internships/montreal?utm_source=github&utm_medium=readme) · [Vancouver](https://csjobs.ca/internships/vancouver?utm_source=github&utm_medium=readme) · [Calgary](https://csjobs.ca/internships/calgary?utm_source=github&utm_medium=readme) · [Remote](https://csjobs.ca/internships/remote?utm_source=github&utm_medium=readme) · [International students](https://csjobs.ca/internships/international-students?utm_source=github&utm_medium=readme)
 
 ⭐ **Star this repo** so it's here when recruiting season hits — and share it with your co-op group chat.
 
-_Last updated January 1, 2027 at 15:40 UTC_
+_Last updated January 1, 2027 at 18:05 UTC_
 
 ---
 
@@ -41,6 +41,7 @@ _Last updated January 1, 2027 at 15:40 UTC_
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | :---: | :---: |
+| **[Celestica](https://csjobs.ca/companies/celestica?utm_source=github&utm_medium=readme)** | 🔥 Student Intern, Engineering Project Management (Technology Accelerators) | Toronto, ON | [Apply](https://csjobs.ca/jobs/2129455/student-intern-engineering-project-management-technology-accelerators-at-celesti?utm_source=github&utm_medium=readme) | Jan 1 |
 | **[Capital One](https://csjobs.ca/companies/capital-one?utm_source=github&utm_medium=readme)** | 🔥 Intern, Full Stack Software Engineer - Team Pickle - Summer 2027 | Toronto, ON | [Apply](https://csjobs.ca/jobs/2127793/intern-full-stack-software-engineer-team-pickle-summer-2027-at-capital-one?utm_source=github&utm_medium=readme) | Jan 1 |
 | ↳ | 🔥 Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027 | Toronto, ON | [Apply](https://csjobs.ca/jobs/2127792/intern-backend-software-engineer-team-customer-acquisitions-app-experience-summe?utm_source=github&utm_medium=readme) | Jan 1 |
 | ↳ | 🔥 Intern, Data Scientist - Summer 2027 | Toronto, ON | [Apply](https://csjobs.ca/jobs/2127738/intern-data-scientist-summer-2027-at-capital-one?utm_source=github&utm_medium=readme) | Jan 1 |
@@ -109,8 +110,7 @@ _Last updated January 1, 2027 at 15:40 UTC_
 | **[Lactalis](https://csjobs.ca/companies/lactalis?utm_source=github&utm_medium=readme)** | Category Management and Data Analysis Intern - 8 months | Longueuil, QC | [Apply](https://csjobs.ca/jobs/2083066/category-management-and-data-analysis-intern-8-months-at-lactalis?utm_source=github&utm_medium=readme) | Dec 28 |
 | **[Brookfield Renewable](https://csjobs.ca/companies/brookfield-renewable?utm_source=github&utm_medium=readme)** | Intern, IT Support & Microsoft 365 | Gatineau, QC | [Apply](https://csjobs.ca/jobs/2081810/intern-it-support-microsoft-365-at-brookfield-renewable?utm_source=github&utm_medium=readme) | Dec 28 |
 | **[BMO Financial](https://csjobs.ca/companies/bmo-financial?utm_source=github&utm_medium=readme)** | Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | [Apply](https://csjobs.ca/jobs/2080366/junior-software-developer-summer-2027-co-op-internship-8-months-at-bmo-financial?utm_source=github&utm_medium=readme) | Dec 28 |
-| **[NovAtel](https://csjobs.ca/companies/novatel?utm_source=github&utm_medium=readme)** | Sales Engineering Intern | Calgary, AB | [Apply](https://csjobs.ca/jobs/2078983/sales-engineering-intern-at-novatel-inc?utm_source=github&utm_medium=readme) | Dec 28 |
-| **[BMO Financial](https://csjobs.ca/companies/bmo-financial?utm_source=github&utm_medium=readme)** | Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | [Apply](https://csjobs.ca/jobs/2078909/cloud-business-strategy-analytics-analyst-summer-2027-co-op-internship-4-months-?utm_source=github&utm_medium=readme) | Dec 28 |
+| ↳ | Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON | [Apply](https://csjobs.ca/jobs/2078909/cloud-business-strategy-analytics-analyst-summer-2027-co-op-internship-4-months-?utm_source=github&utm_medium=readme) | Dec 28 |
 | ↳ | Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON | [Apply](https://csjobs.ca/jobs/2078908/database-analyst-summer-2027-co-op-internship-8-months-at-bmo-financial-group?utm_source=github&utm_medium=readme) | Dec 28 |
 | ↳ | Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON | [Apply](https://csjobs.ca/jobs/2078907/data-analyst-intern-summer-2027-co-op-internship-4-months-at-bmo-financial-group?utm_source=github&utm_medium=readme) | Dec 28 |
 | ↳ | Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON | [Apply](https://csjobs.ca/jobs/2078906/data-scientist-intern-summer-2027-co-op-internship-4-months-at-bmo-financial-gro?utm_source=github&utm_medium=readme) | Dec 28 |
@@ -320,7 +320,6 @@ _Last updated January 1, 2027 at 15:40 UTC_
 | **[Scotiabank](https://csjobs.ca/companies/scotiabank?utm_source=github&utm_medium=readme)** | Wealth Management - Data Analytics Internship/Co-op - Summer 2027 | Toronto, ON | [Apply](https://csjobs.ca/jobs/2100992/wealth-management-data-analytics-internship-co-op-summer-2027-at-scotiabank?utm_source=github&utm_medium=readme) | Dec 10 |
 | **[Mackenzie Investments](https://csjobs.ca/companies/mackenzie-investments?utm_source=github&utm_medium=readme)** | Data Engineer Intern (Summer 2027) | Toronto, ON | [Apply](https://csjobs.ca/jobs/2042674/data-engineer-intern-summer-2027-at-mackenzie-investments?utm_source=github&utm_medium=readme) | Dec 10 |
 | **[AON3D](https://csjobs.ca/companies/aon3d?utm_source=github&utm_medium=readme)** | Software Developer Intern | Montréal, QC | [Apply](https://csjobs.ca/jobs/1915479/software-developer-intern-at-aon3d?utm_source=github&utm_medium=readme) | Dec 10 |
-| **[Celestica](https://csjobs.ca/companies/celestica?utm_source=github&utm_medium=readme)** | Student Intern, Engineering Project Management (Technology Accelerators) | Toronto, ON | [Apply](https://csjobs.ca/jobs/1915447/student-intern-engineering-project-management-technology-accelerators-at-celesti?utm_source=github&utm_medium=readme) | Dec 10 |
 | **[Deloitte](https://csjobs.ca/companies/deloitte?utm_source=github&utm_medium=readme)** | Analyst Intern, Software Engineering, Innovation CoE | Toronto | [Apply](https://csjobs.ca/jobs/1894287/analyst-intern-software-engineering-innovation-coe-at-deloitte?utm_source=github&utm_medium=readme) | Dec 10 |
 | **[Asana](https://csjobs.ca/companies/asana?utm_source=github&utm_medium=readme)** | Software Engineer Intern | Vancouver, BC | [Apply](https://csjobs.ca/jobs/1893471/software-engineer-intern-at-asana?utm_source=github&utm_medium=readme) | Dec 10 |
 | **[Mackenzie Investments](https://csjobs.ca/companies/mackenzie-investments?utm_source=github&utm_medium=readme)** | Data Engineering Intern, Pod Data Enablement | Toronto | [Apply](https://csjobs.ca/jobs/1881405/data-engineering-intern-pod-data-enablement-at-mackenzie-investments?utm_source=github&utm_medium=readme) | Dec 10 |
